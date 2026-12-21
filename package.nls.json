@@ -3,6 +3,7 @@
   "extension.description": "Show a custom tree of your local projects in the Activity Bar.",
   "viewsContainers.projectTree.title": "Project Tree",
   "views.projectTree.name": "Project Tree",
+  "views.projectTree.welcome": "Your project list is empty. [Add a project](command:projectTree.addProject) or [edit the config](command:projectTree.openConfig).",
   "commands.editConfig.title": "Edit Config",
   "commands.refresh.title": "Refresh",
   "commands.openHere.title": "Open Project (Current Window)",

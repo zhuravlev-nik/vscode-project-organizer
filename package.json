@@ -3,7 +3,7 @@
   "displayName": "%extension.displayName%",
   "description": "%extension.description%",
   "publisher": "nzhuravlev",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "icon": "resources/icon.png",
   "license": "MIT",
   "repository": {
@@ -48,6 +48,12 @@
         }
       ]
     },
+    "viewsWelcome": [
+      {
+        "view": "projectTreeView",
+        "contents": "%views.projectTree.welcome%"
+      }
+    ],
     "commands": [
       {
         "command": "projectTree.openConfig",

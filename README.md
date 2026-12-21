@@ -5,6 +5,7 @@ Project Tree Organizer shows a custom tree of your local projects in the Activit
 ## Features
 
 - Project categories and projects are loaded from a JSON config file.
+- The empty view offers shortcuts to add a project or edit the config.
 - Open config directly from the view.
 - Add projects via **Project Tree: Add Project** wizard (select folder, name and category). Paths inside `~/` are stored relative to make configs portable.
 - Edit or remove existing projects from the tree (rename, change path/icon, move to another category).

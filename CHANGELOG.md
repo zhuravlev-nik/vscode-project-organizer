@@ -4,7 +4,12 @@ All notable changes to the "vcode-project-tree" extension will be documented in 
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
-## [Unreleased]
+## [0.5.0] - 2026-12-21
+
+### Changed
+- Refreshed the Marketplace icon with a restrained, geometric project-tree mark.
+- Updated the VS Code API type definitions to 1.150.
+- Added localized empty-view actions for adding a project or opening the config.
 
 ## [0.4.1] - 2026-03-05
 ### Fixed

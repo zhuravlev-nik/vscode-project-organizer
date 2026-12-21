@@ -3,6 +3,7 @@
   "extension.description": "Отображает в боковой панели VS Code дерево ваших локальных проектов.",
   "viewsContainers.projectTree.title": "Дерево проектов",
   "views.projectTree.name": "Дерево проектов",
+  "views.projectTree.welcome": "Список проектов пуст. [Добавить проект](command:projectTree.addProject) или [изменить конфиг](command:projectTree.openConfig).",
   "commands.editConfig.title": "Изменить конфиг",
   "commands.refresh.title": "Обновить",
   "commands.openHere.title": "Открыть проект (текущее окно)",
